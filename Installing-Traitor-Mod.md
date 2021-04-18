@@ -1,4 +1,3 @@
-# Installing Traitor Mod
 ## Instructions
 1. Download [latest version of Barotrauma Lua](https://github.com/evilfactory/Barotrauma-lua-attempt/releases/download/untagged-646d0487295aefe25da9/barotrauma_lua.zip)
 2. Extract the zip file, you should get a folder called barotrauma_lua
