@@ -19,7 +19,11 @@
 7. Done! Now run Barotrauma.exe to run the modded game
 
 ## Notice
-Respawn Shuttles must be always enabled or the server can crash
+Respawn Shuttles must be always enabled or the server can crash,
+you can fix this by editing the config file and changing
+`config.traitorShipEnabled = true`
+to
+`config.traitorShipEnabled = false`
 
 ## Configuration
 You may want to change some settings of the Traitor Mod, you can do that by opening the file `Lua/traitormod/traitorconfig.lua` in your favorite text editor and editing it
@@ -40,8 +44,11 @@ config.codewords = codewords
 config.amountCodewords = 2
 config.traitorSpawnDelay = 60
 config.nextMissionDelay = 60
+
+config.traitorShipEnabled = true -- set this to false for the respawn shuttles to work
 config.traitorShipChance = 15
 config.traitorShipGodModeDistance = 4000
+
 
 -- Traitor Selection Options
 config.roundEndPercentageIncrease = 10
@@ -51,7 +58,7 @@ config.traitorPenalty = 5
 
 -- >=12 players = 3 traitors, >=8 players = 2 traitors, default = 1 traitor
 config.getAmountTraitors = function (amountClients)
-    if amountClients >= 12 then return 3 end -- if theres 12 or more players, 3 traitors will be selected
+	if amountClients >= 12 then return 3 end -- if theres 12 or more players, 3 traitors will be selected
 
     if amountClients >= 8 then return 2 end -- if theres 8 or more players, 2 traitors will be selected
 
