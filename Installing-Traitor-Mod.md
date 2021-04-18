@@ -22,7 +22,9 @@
 Respawn Shuttles must be always enabled or the server can crash,
 you can fix this by editing the config file and changing
 `config.traitorShipEnabled = true`
+
 to
+
 `config.traitorShipEnabled = false`
 
 ## Configuration
