@@ -18,6 +18,9 @@
 
 7. Done! Now run Barotrauma.exe to run the modded game
 
+## Notice
+Respawn Shuttles must be always enabled or the server can crash
+
 ## Configuration
 You may want to change some settings of the Traitor Mod, you can do that by opening the file `Lua/traitormod/traitorconfig.lua` in your favorite text editor and editing it
 
