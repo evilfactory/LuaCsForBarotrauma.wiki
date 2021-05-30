@@ -18,7 +18,9 @@
 
 7. Done! Now run Barotrauma.exe to run the modded game
 
-## Notice
+## Configuration
+You may want to change some settings of the Traitor Mod, you can do that by opening the file `Lua/traitormod/traitorconfig.lua` in your favorite text editor and editing it
+
 When Traitor Ship is enabled, it uses the respawn shuttle to spawn the traitors,
 disabling the respawn shuttle will lead to a warning being displayed in chat every round,
 and will ignore the infiltration round.
@@ -30,9 +32,6 @@ to
 
 `config.traitorShipEnabled = false`
 in the `traitorconfig.lua` file
-
-## Configuration
-You may want to change some settings of the Traitor Mod, you can do that by opening the file `Lua/traitormod/traitorconfig.lua` in your favorite text editor and editing it
 
 ### Sample Config
 ```lua
