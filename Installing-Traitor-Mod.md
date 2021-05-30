@@ -34,6 +34,8 @@ to
 `config.traitorShipEnabled = false`
 in the `traitorconfig.lua` file
 
+When changing config while the server is active, you can type in the debug console (f3) the command `reloadlua`. warning: don't do this while a round is being played, or it can lead to unexpected behaviour.
+
 ### Sample Config
 ```lua
 local config = {}
