@@ -26,6 +26,7 @@ disabling the respawn shuttle will lead to a warning being displayed in chat eve
 and will ignore the infiltration round.
 
 if you want respawn shuttles, set this
+
 `config.traitorShipEnabled = true`
 
 to
