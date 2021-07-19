@@ -58,12 +58,13 @@ config.codewords = codewords
 config.amountCodewords = 2
 config.traitorSpawnDelay = 60
 config.nextMissionDelay = 60
+config.chooseBotsAsTraitorTargets = false
 
 config.endRoundWhenAllTraitorsDie = false
 config.endRoundDelayInSeconds = 60
 
 config.traitorShipEnabled = true -- set this to false for the respawn shuttles to work
-config.traitorShipChance = 15
+config.traitorShipChance = 10
 config.traitorShipGodModeDistance = 4000
 
 config.enableCommunicationsOffline = true
@@ -71,7 +72,8 @@ config.communicationsOfflineChance = 15
 
 -- Gameplay Options
 config.enableSabotage = true -- allow everyone to sabotage
-config.enableWifiChat = true -- deprecated
+config.enableWifiChat = true -- fixes wifi chat
+config.disableCrewMenu = true -- disables the crew menu by changing everyone's team to friendly npc
 
 -- Traitor Selection Options
 config.roundEndPercentageIncrease = 10
@@ -85,13 +87,12 @@ config.getAmountTraitors = function (amountClients)
 
     if amountClients >= 8 then return 2 end -- if theres 8 or more players, 2 traitors will be selected
 
-	if amountClients == 1 then return 0 end
-
     return 1 -- if theres less than 8 players, there will only one traitor
 end
 
 -- shipTraitors and normal traitors will be selected equally
 config.getAmountShipTraitors = config.getAmountTraitors
+
 
 return config;
 ```
