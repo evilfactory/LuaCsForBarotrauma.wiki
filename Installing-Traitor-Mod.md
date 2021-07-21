@@ -52,20 +52,26 @@ local codewords = {
 	"tire", "trunk", "blow sticks", "thrashers"
 }
 
-config.enableTraitors = true
 
 config.codewords = codewords
 config.amountCodewords = 2
-config.traitorSpawnDelay = 60
+config.traitorSpawnDelay = 5
 config.nextMissionDelay = 60
 config.chooseBotsAsTraitorTargets = false
 
 config.endRoundWhenAllTraitorsDie = false
 config.endRoundDelayInSeconds = 60
 
-config.traitorShipEnabled = true -- set this to false for the respawn shuttles to work
-config.traitorShipChance = 10
-config.traitorShipGodModeDistance = 4000
+config.overrideDefaultTraitors = true
+
+config.assassinationEnabled = true
+
+config.infiltrationEnabled = true -- set this to false for the respawn shuttles to work
+config.infiltrationChance = 15
+config.infiltrationShipGodModeDistance = 4000
+
+config.thethingEnabled = false
+config.thethingChance = 50
 
 config.enableCommunicationsOffline = true
 config.communicationsOfflineChance = 15
@@ -90,8 +96,9 @@ config.getAmountTraitors = function (amountClients)
     return 1 -- if theres less than 8 players, there will only one traitor
 end
 
--- shipTraitors and normal traitors will be selected equally
-config.getAmountShipTraitors = config.getAmountTraitors
+-- infiltration traitors, the things and assassination traitors will be selected equally
+config.getAmountInfiltrationTraitors = config.getAmountTraitors
+config.getAmountTheThings = config.getAmountTraitors
 
 
 return config;
