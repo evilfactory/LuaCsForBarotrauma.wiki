@@ -1,5 +1,5 @@
 ## Instructions
-1. Download [latest version of Barotrauma Lua](https://github.com/evilfactory/Barotrauma-lua-attempt/releases/download/4.6/barotrauma_lua.zip)
+1. Download [latest version of Barotrauma Lua](https://github.com/evilfactory/Barotrauma-lua-attempt/releases/download/v4.7/barotrauma_lua.zip)
 2. Extract the zip file, you should get a folder called barotrauma_lua
 3. Find the Content folder in your original Barotrauma game:
 
@@ -11,8 +11,8 @@
 
 ![](https://cdn.discordapp.com/attachments/799752463619325968/833133217300742154/unknown.png)
 
-5. Download [Latest version of the Traitor Mod](https://github.com/evilfactory/Barotrauma-lua-attempt/releases/download/4.6/traitormod.zip)
-6. Extract the zip file into the Lua folder of barotrauma_lua
+5. Download [Latest version of the Traitor Mod](https://github.com/evilfactory/Barotrauma-lua-attempt/releases/download/v4.7/traitormod.zip)
+6. Extract the zip file into the Mods folder of barotrauma_lua
 
 ![](https://cdn.discordapp.com/attachments/799752463619325968/833134237698883624/unknown.png)
 
