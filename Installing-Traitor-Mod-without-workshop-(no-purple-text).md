@@ -23,7 +23,7 @@
 You may want to copy the configuration files from your old game so you don't loose your ban list and server configuration.
 
 ## Configuration
-You may want to change some settings of the Traitor Mod, you can do that by opening the file `Lua/traitormod/traitorconfig.lua` in your favorite text editor and editing it
+You may want to change some settings of the Traitor Mod, you can do that by opening the file `Mods/traitormod/Lua/traitorconfig.lua` in your favorite text editor and editing it
 
 When Infiltration is enabled, it uses the respawn shuttle to spawn the traitors,
 disabling the respawn shuttle will lead to a warning being displayed in chat every round,
