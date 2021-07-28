@@ -31,7 +31,7 @@ and will ignore the infiltration round.
 
 if you want respawn shuttles, set this
 
-```
+```lua
 local config = {}
 
 local codewords = {
