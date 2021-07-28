@@ -31,18 +31,7 @@ and will ignore the infiltration round.
 
 if you want respawn shuttles, set this
 
-`config.traitorShipEnabled = true`
-
-to
-
-`config.traitorShipEnabled = false`
-in the `traitorconfig.lua` file
-
-When changing config while the server is active, you can type in the debug console (f3) the command `reloadlua`. warning: don't do this while a round is being played, or it can lead to unexpected behaviour.
-
-### Sample Config
-```lua
-local config = {}
+`local config = {}
 
 local codewords = {
 	"pomegrenade", "tabacco", "fish", "nonsense", "europa", "clown",
@@ -55,31 +44,31 @@ local codewords = {
 
 config.codewords = codewords
 config.amountCodewords = 2
-config.traitorSpawnDelay = 5
+config.traitorSpawnDelay = 60
 config.nextMissionDelay = 60
 config.chooseBotsAsTraitorTargets = false
 
 config.endRoundWhenAllTraitorsDie = false
 config.endRoundDelayInSeconds = 60
 
-config.overrideDefaultTraitors = true
+config.overrideDefaultTraitors = true -- never set this to false
 
 config.assassinationEnabled = true
 
-config.infiltrationEnabled = true -- set this to false for the respawn shuttles to work
+config.infiltrationEnabled = false -- set this to false for the respawn shuttles to work
 config.infiltrationChance = 15
 config.infiltrationShipGodModeDistance = 4000
 
 config.thethingEnabled = false
 config.thethingChance = 50
 
-config.enableCommunicationsOffline = true
+config.enableCommunicationsOffline = false
 config.communicationsOfflineChance = 15
 
 -- Gameplay Options
 config.enableSabotage = true -- allow everyone to sabotage
 config.enableWifiChat = true -- fixes wifi chat
-config.disableCrewMenu = true -- disables the crew menu by changing everyone's team to friendly npc
+config.disableCrewMenu = false -- disables the crew menu by changing everyone's team to friendly npc
 
 -- Traitor Selection Options
 config.roundEndPercentageIncrease = 10
