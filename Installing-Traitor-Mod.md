@@ -31,7 +31,8 @@ and will ignore the infiltration round.
 
 if you want respawn shuttles, set this
 
-`local config = {}
+```
+local config = {}
 
 local codewords = {
 	"pomegrenade", "tabacco", "fish", "nonsense", "europa", "clown",
