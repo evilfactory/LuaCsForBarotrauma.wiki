@@ -14,7 +14,7 @@
 5. Download [Latest version of the Traitor Mod](https://github.com/evilfactory/Barotrauma-lua-attempt/releases/download/v4.7/traitormod.zip)
 6. Extract the zip file into the Mods folder of barotrauma_lua
 
-![](https://cdn.discordapp.com/attachments/799752463619325968/833134237698883624/unknown.png)
+![](https://cdn.discordapp.com/attachments/799752463619325968/870009646000271400/unknown.png)
 
 7. Done! Now run Barotrauma.exe to run the modded game
 
