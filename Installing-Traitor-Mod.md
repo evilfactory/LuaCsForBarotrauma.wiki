@@ -29,7 +29,10 @@ When Infiltration is enabled, it uses the respawn shuttle to spawn the traitors,
 disabling the respawn shuttle will lead to a warning being displayed in chat every round,
 and will ignore the infiltration round.
 
-if you want respawn shuttles, set this
+if you want respawn shuttles, set
+`config.infiltrationEnabled = false`
+to
+`config.infiltrationEnabled = false`
 
 ```lua
 local config = {}
