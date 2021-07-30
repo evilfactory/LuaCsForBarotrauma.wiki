@@ -1,1 +1,47 @@
-t
+If you want to learn how Lua works and the syntax, you can check this website https://www.tutorialspoint.com/lua/lua_overview.htm
+
+# Getting started
+
+When creating a new lua mod, you will need to create a new folder on the **Mods** folder, then inside this folder you will need to create a folder called **Lua**, and then inside the Lua folder you create a folder called **Autorun**, inside this folder you can add your lua scripts that will be executed automatically, it will look something like this `Mods/MyMod/Lua/Autorun/test.lua`
+
+Now you can open **test.lua** in your favorite text editor (vscode recommended) and type in **print("Hello, world")**, now you can start the server by hosting a game or running the server executable manually, you will see in your console a text appear with the text that you entered in print, you can now type in the server console reloadlua, this will rerun all the lua scripts. You can also type in lua <script> to run a short lua snippet, like this `lua print('Hello, world')`, remember to remove double quotes, because barotrauma discord automatically formats those.
+
+## Hooks
+
+Hooks are basically functions that get called when events happen in-game, like chat messages.
+
+You can add a new hook like this:
+```lua
+Hook.Add("roundStart", "myRoundStartHook", function()
+     print("round has started!")
+end)
+```
+The first argument is the event name, the second is the hook name and the third is the function that will be called.
+other example:
+
+```lua
+Hook.Add("chatMessage", "myChatMessageHook", function(message, client)
+     print(client.name .. " typed in chat " .. message)
+end)
+```
+
+
+
+### List of hooks
+* **chatMessage** - Gets called every time someone sends a message, the function provides message and client as the arguments, if you return true, you will cancel the message.
+* **think** - Gets called every update in-game.
+* **clientConnected** - Gets called every time someone joins the server, provides a client as argument.
+* **clientDisconnected** - Gets called every time someone leaves the server, provides a client as argument.
+* **roundStart** - Gets called every time the a new round starts.
+* **roundEnd** - Gets called every time the round ends.
+
+## Player class
+* Character[] GetAllCharacters()
+* Client[] GetAllClients()
+* SetClientCharacter(Client client, Character character)
+
+## Game class
+* SendMessage(string msg, ChatMessageType messageType, Client sender = null, Character character = null)
+* Log(string message, ServerLogMessageType type)
+* Character Spawn(string name, Vector2 worldPos)
+* ExecuteCommand(string command)
