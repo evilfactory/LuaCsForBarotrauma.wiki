@@ -4,7 +4,7 @@ If you want to learn how Lua works and the syntax, you can check this website ht
 
 When creating a new lua mod, you will need to create a new folder on the **Mods** folder, then inside this folder you will need to create a folder called **Lua**, and then inside the Lua folder you create a folder called **Autorun**, inside this folder you can add your lua scripts that will be executed automatically, it will look something like this `Mods/MyMod/Lua/Autorun/test.lua`
 
-Now you can open **test.lua** in your favorite text editor (vscode recommended) and type in **print("Hello, world")**, now you can start the server by hosting a game or running the server executable manually, you will see in your console a text appear with the text that you entered in print, you can now type in the server console reloadlua, this will rerun all the lua scripts. You can also type in lua <script> to run a short lua snippet, like this `lua print('Hello, world')`, remember to remove double quotes, because barotrauma discord automatically formats those.
+Now you can open **test.lua** in your favorite text editor (vscode recommended) and type in **print("Hello, world")**, now start the server by hosting a game or running the server executable manually, you will see in your console a text appear with the text that you entered in print, you can now type in the server console reloadlua, this will rerun all the lua scripts. You can also type in lua <script> to run a short lua snippet, like this `lua print('Hello, world')`, remember to remove double quotes, because barotrauma discord automatically formats those.
 
 ## Hooks
 
