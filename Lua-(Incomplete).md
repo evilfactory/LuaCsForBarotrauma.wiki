@@ -35,6 +35,8 @@ end)
 * **roundStart** - Gets called every time the a new round starts.
 * **roundEnd** - Gets called every time the round ends.
 
+(not everything is documented here, i'm still adding stuff)
+
 ## Player class
 * Character[] GetAllCharacters()
 * Client[] GetAllClients()
