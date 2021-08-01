@@ -37,13 +37,35 @@ end)
 
 (not everything is documented here, i'm still adding stuff)
 
-## Player class
+## Player
 * Character[] GetAllCharacters()
 * Client[] GetAllClients()
 * SetClientCharacter(Client client, Character character)
 
-## Game class
+## Game
 * SendMessage(string msg, ChatMessageType messageType, Client sender = null, Character character = null)
+* SendTraitorMessage(Client client, string msg, string missionid, TraitorMessageType type)
+* SendDirectChatMessage(string sendername, string text, Character sender, ChatMessageType messageType = ChatMessageType.Private, Client client = null)
+* Explode(Vector2 pos, float range = 100, float force = 30, float damage = 30, float structureDamage = 30, float itemDamage = 30, float empStrength = 0, float ballastFloraStrength = 0)
+* SpawnItem(string name, Vector2 pos, bool inventory = false, Character character = null)
 * Log(string message, ServerLogMessageType type)
 * Character Spawn(string name, Vector2 worldPos)
 * ExecuteCommand(string command)
+* Kick(Client client, string reason = "")
+* Ban(Client client, string reason = "", bool range = false, float seconds = -1)
+* OverrideTraitors(bool o)
+* OverrideRespawnSub(bool o)
+* AllowWifiChat(bool o)
+* DispatchRespawnSub()
+
+## Random
+* int Range(min, max)
+* float RangeFloat(min, max)
+
+# Time
+* float GetTime()
+
+## Vectors
+* Vector2 CreateVector2(x, y)
+* Vector3 CreateVector3(x, y, z)
+* Vector4 CreateVector4(x, y, z, w)
