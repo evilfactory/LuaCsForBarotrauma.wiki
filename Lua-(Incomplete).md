@@ -36,7 +36,7 @@ end)
 * **clientDisconnected** - Gets called every time someone leaves the server, provides a client as argument.
 * **roundStart** - Gets called every time the a round starts.
 * **roundEnd** - Gets called every time the ends.
-
+* **characterDeath** - Gets called every time a character dies, provides a Character as argument.
 
 ## Player
 * Character[] GetAllCharacters()
