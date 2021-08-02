@@ -32,8 +32,8 @@ end)
 * **think** - Gets called every update in-game.
 * **clientConnected** - Gets called every time someone joins the server, provides a client as argument.
 * **clientDisconnected** - Gets called every time someone leaves the server, provides a client as argument.
-* **roundStart** - Gets called every time the a new round starts.
-* **roundEnd** - Gets called every time the round ends.
+* **roundStart** - Gets called every time the a round starts.
+* **roundEnd** - Gets called every time the ends.
 
 (not everything is documented here, i'm still adding stuff)
 
