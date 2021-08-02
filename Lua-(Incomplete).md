@@ -1,5 +1,7 @@
 If you want to learn how Lua works and the syntax, you can check this website https://www.tutorialspoint.com/lua/lua_overview.htm
 
+(not everything is documented here, i'm still adding stuff)
+
 # Getting started
 
 When creating a new lua mod, you will need to create a new folder on the **Mods** folder, then inside this folder you will need to create a folder called **Lua**, and then inside the Lua folder you create a folder called **Autorun**, inside this folder you can add your lua scripts that will be executed automatically, it will look something like this `Mods/MyMod/Lua/Autorun/test.lua`
@@ -35,7 +37,6 @@ end)
 * **roundStart** - Gets called every time the a round starts.
 * **roundEnd** - Gets called every time the ends.
 
-(not everything is documented here, i'm still adding stuff)
 
 ## Player
 * Character[] GetAllCharacters()
