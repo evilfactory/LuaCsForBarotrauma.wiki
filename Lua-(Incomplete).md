@@ -79,3 +79,4 @@ end)
 ## Level
 ## Submarine
 ## WayPoint
+## AfflictionPrefab
