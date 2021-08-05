@@ -46,6 +46,7 @@ end)
 * SetClientCharacter(Client client, Character character)
 * Kick(Client client, string reason = "")
 * Ban(Client client, string reason = "", bool range = false, float seconds = -1)
+* UnbanPlayer(string player, string endpoint)
 
 ## Game
 * SendMessage(string msg, ChatMessageType messageType, Client sender = null, Character character = null)
@@ -80,3 +81,32 @@ end)
 ## Submarine
 ## WayPoint
 ## AfflictionPrefab
+
+# Examples
+
+```lua
+Hook.Add('chatMessage', 'suicide_mod', function(msg, client)
+    if msg == '!suicide' and client.Character ~= nil then
+        client.Character.Kill(CauseOfDeathType.Unknown)
+        Game.SendMessage(client.name .. ' killed himself!', ChatMessageType.Server)
+        return true -- hide message
+    end
+end)
+```
+
+```lua
+local characters = Player.GetAllCharacters()
+local biteWoundsPrefab
+
+for k, v in pairs(AfflictionPrefab.ListArray) do
+    if v.name == "Bite wounds" then 
+       biteWoundsPrefab = v 
+       return 
+    end
+end
+
+for k, v in pairs(characters) do
+   v.CharacterHealth.ApplyAffliction(v.AnimController.MainLimb, biteWoundsPrefab.Instantiate(100));
+end
+```
+
