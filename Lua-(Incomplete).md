@@ -51,7 +51,7 @@ end)
 ## Game
 * SendMessage(string msg, ChatMessageType messageType, Client sender = null, Character character = null)
 * SendTraitorMessage(Client client, string msg, string missionid, TraitorMessageType type)
-* SendDirectChatMessage(string sendername, string text, Character sender, ChatMessageType messageType = ChatMessageType.Private, Client client = null)
+* SendDirectChatMessage(string sendername, string text, Character sender, ChatMessageType messageType = ChatMessageType.Private, Client client = null, string iconStyle = "")
 * Explode(Vector2 pos, float range = 100, float force = 30, float damage = 30, float structureDamage = 30, float itemDamage = 30, float empStrength = 0, float ballastFloraStrength = 0)
 * SpawnItem(string name, Vector2 pos, bool inventory = false, Character character = null)
 * Log(string message, ServerLogMessageType type)
