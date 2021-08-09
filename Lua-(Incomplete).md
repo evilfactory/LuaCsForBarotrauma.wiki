@@ -39,6 +39,7 @@ end)
 * **roundStart** - Gets called every time the a round starts.
 * **roundEnd** - Gets called every time the ends.
 * **characterDeath** - Gets called every time a character dies, provides a Character as argument.
+* **afflictionApplied** - Gets called every time an affliction is applied, has 3 arguments, CharacterHealth, Affliction, and Limb (can be nil), you can cancel the affliction by returning true.
 
 ## Player
 * Character[] GetAllCharacters()
