@@ -46,7 +46,6 @@ end)
 * **itemEquip**
 * **itemUnequip**
 
-itemSecondaryUse
 ## Player
 * Character[] GetAllCharacters()
 * Client[] GetAllClients()
