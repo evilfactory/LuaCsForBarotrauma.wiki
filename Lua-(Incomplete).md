@@ -68,6 +68,7 @@ end)
 * OverrideRespawnSub(bool o)
 * AllowWifiChat(bool o)
 * DispatchRespawnSub()
+* RemoveItem(Item item)
 
 ## Random
 * int Range(min, max)
