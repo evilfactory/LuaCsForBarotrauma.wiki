@@ -42,6 +42,7 @@ end)
 * **afflictionApplied** - Gets called every time an affliction is applied, has 3 arguments, CharacterHealth, Affliction, and Limb (can be nil), you can cancel the affliction by returning true.
 * **itemUse**
 * **itemSecondaryUse**
+* **itemApplyTreatment**
 * **itemDrop**
 * **itemEquip**
 * **itemUnequip**
