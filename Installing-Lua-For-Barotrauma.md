@@ -1,5 +1,5 @@
 ## Instructions
-1. Download [latest version of Barotrauma Lua](https://github.com/evilfactory/Barotrauma-lua-attempt/releases/download/v4.8/barotrauma_lua_windows.zip)
+1. Download [latest version of Barotrauma Lua](https://github.com/evilfactory/Barotrauma-lua-attempt/releases/download/v5.0/barotrauma_lua_windows.zip)
 2. Extract the zip file, you should get a folder called barotrauma_lua
 3. Find the Content folder in your original Barotrauma game:
 
