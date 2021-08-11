@@ -13,4 +13,5 @@
 
 5. Done! Now run Barotrauma.exe to run the modded game
 
-
+## Updating
+To update you only need to replace the DedicatedServer.dll file from the latest release.
