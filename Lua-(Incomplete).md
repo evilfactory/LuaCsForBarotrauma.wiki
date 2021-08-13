@@ -118,3 +118,13 @@ for k, v in pairs(characters) do
 end
 ```
 
+```lua
+Hook.Add("itemApplyTreatment", "testItemApplyTreatment", function (item, user, character, targetlimb)
+    if item.name == "Bandage" then
+        local pos = character.WorldPosition
+        Game.Explode(pos, 1, 500, 5000, 5000, 5000)
+
+        Game.RemoveItem(item)
+    end
+end)
+```
