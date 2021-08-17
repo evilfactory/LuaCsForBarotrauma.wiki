@@ -75,8 +75,8 @@ end)
 * RemoveItem(Item item)
 * Signal CreateSignal(string value, int stepsTaken = 1, Character sender = null, Item source = null, float power = 0, float strength = 1)
 * ItemPrefab GetItemPrefab(string itemNameOrId)
-* Item SpawnItemPrefabInsideInventory(ItemPrefab itemPrefab, Inventory inventory)
-* Item SpawnItemPrefab(ItemPrefab itemPrefab, Vector2 position)
+* AddItemPrefabToSpawnQueue(ItemPrefab itemPrefab, Vector2 position, DynValue spawned = null)
+* AddItemPrefabToSpawnQueue(ItemPrefab itemPrefab, Inventory inventory, DynValue spawned = null)
 
 ## Random
 * int Range(min, max)
