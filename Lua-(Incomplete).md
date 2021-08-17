@@ -138,11 +138,10 @@ end)
 ```
 
 ```lua
+-- for example: create an item in xml named RandomComponent and add the wiring inputs/outputs trigger_random and random_out
 Hook.Add("signalReceived", "signalReceivedTest", function (signal, connection)
-
     if connection.Item.name == "RandomComponent" and connection.Name == "trigger_random" then
         connection.Item.SendSignal(tostring(Random.Range(0, 100)), "random_out")
     end
-
 end)
 ```
