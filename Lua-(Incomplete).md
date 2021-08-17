@@ -49,7 +49,6 @@ end)
 * **gapOxygenUpdate**
 * **signalReceived**
 
-### Upcoming: Triggering hook via XML with status effects.
 
 ## Player
 * Character[] GetAllCharacters()
