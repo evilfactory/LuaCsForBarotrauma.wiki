@@ -47,6 +47,7 @@ end)
 * **itemUnequip**
 * **changeFallDamage**
 * **gapOxygenUpdate**
+* **signalReceived**
 
 ### Upcoming: Triggering hook via XML with status effects.
 
@@ -72,6 +73,10 @@ end)
 * AllowWifiChat(bool o)
 * DispatchRespawnSub()
 * RemoveItem(Item item)
+* Signal CreateSignal(string value, int stepsTaken = 1, Character sender = null, Item source = null, float power = 0, float strength = 1)
+* ItemPrefab GetItemPrefab(string itemNameOrId)
+* Item SpawnItemPrefabInsideInventory(ItemPrefab itemPrefab, Inventory inventory)
+* Item SpawnItemPrefab(ItemPrefab itemPrefab, Vector2 position)
 
 ## Random
 * int Range(min, max)
@@ -129,5 +134,15 @@ Hook.Add("itemApplyTreatment", "testItemApplyTreatment", function (item, user, c
 
         Game.RemoveItem(item)
     end
+end)
+```
+
+```lua
+Hook.Add("signalReceived", "signalReceivedTest", function (signal, connection)
+
+    if connection.Item.name == "RandomComponent" and connection.Name == "trigger_random" then
+        connection.Item.SendSignal(tostring(Random.Range(0, 100)), "random_out")
+    end
+
 end)
 ```
