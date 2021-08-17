@@ -30,7 +30,6 @@ end)
 ```
 
 
-
 ### List of hooks
 * **chatMessage** - Gets called every time someone sends a message, the function provides message and client as the arguments, if you return true, you will cancel the message.
 * **think** - Gets called every update in-game.
@@ -46,6 +45,8 @@ end)
 * **itemDrop**
 * **itemEquip**
 * **itemUnequip**
+
+### Upcoming: Triggering hook via XML with status effects.
 
 ## Player
 * Character[] GetAllCharacters()
