@@ -45,6 +45,8 @@ end)
 * **itemDrop**
 * **itemEquip**
 * **itemUnequip**
+* **changeFallDamage**
+* **gapOxygenUpdate**
 
 ### Upcoming: Triggering hook via XML with status effects.
 
