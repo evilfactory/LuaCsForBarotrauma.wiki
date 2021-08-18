@@ -116,7 +116,7 @@ local biteWoundsPrefab
 for k, v in pairs(AfflictionPrefab.ListArray) do
     if v.name == "Bite wounds" then 
        biteWoundsPrefab = v 
-       return 
+       break
     end
 end
 
