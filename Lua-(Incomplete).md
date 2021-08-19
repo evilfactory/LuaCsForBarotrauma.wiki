@@ -81,7 +81,7 @@ end)
 * int Range(min, max)
 * float RangeFloat(min, max)
 
-# Time
+## Timer
 * float GetTime()
 
 ## Vectors
