@@ -89,6 +89,8 @@ end)
 * Vector3 CreateVector3(x, y, z)
 * Vector4 CreateVector4(x, y, z, w)
 
+## Networking
+
 ## Client
 ## Character
 ## Item
@@ -142,5 +144,20 @@ Hook.Add("signalReceived", "signalReceivedTest", function (signal, connection)
     if connection.Item.name == "RandomComponent" and connection.Name == "trigger_random" then
         connection.Item.SendSignal(tostring(Random.Range(0, 100)), "random_out")
     end
+end)
+```
+
+```lua
+local discordWebHook = "your discord webhook here"
+
+local function escapeQuotes(str)
+    return str:gsub("\"", "\\\"")
+end
+
+Hook.Add("chatMessage", "discordIntegration", function (msg, client)
+    local escapedName = escapeQuotes(client.name)
+    local escapedMessage = escapeQuotes(msg)
+
+    Networking.RequestPostHTTP(discordWebHook, '{\"content\": \"'..escapedMessage..'\", \"username\": \"'..escapedName..'\"}')
 end)
 ```
