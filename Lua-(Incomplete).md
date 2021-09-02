@@ -106,6 +106,25 @@ end)
 ## WayPoint
 ## AfflictionPrefab
 
+# Making your mod accept that he is being disabled
+
+Your mod will always be executed even if is it disabled, you can check if your code should be executed with the code below.
+
+```lua
+local enabledPackages = Game.GetEnabledContentPackages()
+local shouldRun = false
+
+for key, value in pairs(enabledPackages) do
+    if value.Name == "MyContentPackage" then
+        shouldRun = true
+    end
+end
+
+if not shouldRun then
+    -- make your code stop 
+end
+```
+
 # Examples
 
 ```lua
