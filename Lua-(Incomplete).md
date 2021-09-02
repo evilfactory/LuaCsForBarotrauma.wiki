@@ -79,6 +79,7 @@ end)
 * ItemPrefab GetItemPrefab(string itemNameOrId)
 * AddItemPrefabToSpawnQueue(ItemPrefab itemPrefab, Vector2 position, DynValue spawned = null)
 * AddItemPrefabToSpawnQueue(ItemPrefab itemPrefab, Inventory inventory, DynValue spawned = null)
+* ContentPackage[] GetEnabledContentPackages()
 
 ## Random
 * int Range(min, max)
