@@ -41,14 +41,14 @@ end)
 * **characterDeath** - Gets called every time a character dies, provides a Character and the killing affliction as argument.
 * **afflictionApplied** - Gets called every time an affliction is applied, has 3 arguments, CharacterHealth, Affliction, and Limb (can be nil), you can cancel the affliction by returning true.
 * **afflictionUpdate** - Gets called every time an affliction updates, provides the Affliction, CharacterHealth, Limb (can also be nil) and the deltaTime.
-* **itemUse**
-* **itemSecondaryUse**
-* **itemApplyTreatment**
-* **itemDrop**
-* **itemEquip**
-* **itemUnequip**
+* **itemUse** - Gets called every time an Item gets "Used", provides the Item,the character using the item, and the targetLimb. You can return true to cancel the usage.
+* **itemSecondaryUse** - Same as itemUse, but theres no targetLimb.
+* **itemApplyTreatment** - Gets called whenever an item is used as a treatment (eg. bandages); Provides the Item,the using Character,and the Character getting treated, and the Limb getting treated.
+* **itemDrop** - Gets called whenever an item is dropped, returns the Item, the Character that dropped the item. You can return true to cancel.
+* **itemEquip** - Gets called whenever an item is equipped, returns the Item,(Character) user. Return true to cancel.
+* **itemUnequip** - Same as itemUnequip, but for unequipping.
 * **changeFallDamage**
-* **gapOxygenUpdate**
+* **gapOxygenUpdate** - Gets called every update when a gap passes oxygen, returns the Gap,First Hull and the Second Hull.
 * **signalReceived** - Gets called everytime an Item receives a wire signal, providing: Signal,Connection
 * **wifiSignalTransmitted** - Gets called everytime a WifiComponent starts transmitting a signal; Provides the WifiComponent,the transmitting Signal, and sentFromChat. You can return true to cancel the signal from being transmitted.
 
