@@ -90,6 +90,9 @@ end)
 * Vector2 CreateVector2(x, y)
 * Vector3 CreateVector3(x, y, z)
 * Vector4 CreateVector4(x, y, z, w)
+* https://docs.microsoft.com/en-us/previous-versions/windows/silverlight/dotnet-windows-silverlight/bb199660(v=xnagamestudio.35)
+* https://docs.microsoft.com/en-us/previous-versions/windows/silverlight/dotnet-windows-silverlight/bb199670(v=xnagamestudio.35)
+* https://docs.microsoft.com/en-us/previous-versions/windows/silverlight/dotnet-windows-silverlight/bb199679(v=xnagamestudio.35)
 
 ## Networking
 
