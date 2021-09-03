@@ -75,3 +75,30 @@ if not shouldRun then
     -- make your code stop 
 end
 ```
+```lua
+Hook.Add("chatMessage","controlhuskcommand",function(msg, client)
+        if msg == "!controlhusk" then
+            if client.Character ~= nil then
+                if not client.Character.IsDead then
+                    return true
+                end
+            end
+            if not client.InGame then
+                return true
+            end
+            local chars = Player.GetAllCharacters()
+            local suitablechars = {}
+            for i = 1, #chars, 1 do
+                local charat = chars[i]
+                if not charat.IsDead and string.match(string.lower(charat.SpeciesName), "husk") and not charat.IsRemotelyControlled then
+                    table.insert(suitablechars, charat)
+                end
+            end
+            if #suitablechars >= 1 then
+                Player.SetClientCharacter(client, suitablechars[Random.Range(1, #suitablechars)])
+            end
+            return true -- hide message
+        end
+    end
+)
+```
