@@ -51,7 +51,7 @@ end)
 * **gapOxygenUpdate** - Gets called every update when a gap passes oxygen, returns the Gap,First Hull and the Second Hull.
 * **signalReceived** - Gets called everytime an Item receives a wire signal, providing: Signal,Connection
 * **wifiSignalTransmitted** - Gets called everytime a WifiComponent starts transmitting a signal; Provides the WifiComponent,the transmitting Signal, and sentFromChat. You can return true to cancel the signal from being transmitted.
-* **serverLog** - Gets called everytime something is logged to the Server Log, returns the text, and the MessageType
+* **serverLog** - Gets called everytime something is logged to the Server Log, returns the text, and the ServerLogMessageType
 
 ## Player
 * Character[] GetAllCharacters()
