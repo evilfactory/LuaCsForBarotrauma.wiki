@@ -60,3 +60,18 @@ Hook.Add("chatMessage", "discordIntegration", function (msg, client)
     Networking.RequestPostHTTP(discordWebHook, '{\"content\": \"'..escapedMessage..'\", \"username\": \"'..escapedName..'\"}')
 end)
 ```
+
+```lua
+local enabledPackages = Game.GetEnabledContentPackages()
+local shouldRun = false
+
+for key, value in pairs(enabledPackages) do
+    if value.Name == "MyContentPackage" then
+        shouldRun = true
+    end
+end
+
+if not shouldRun then
+    -- make your code stop 
+end
+```
