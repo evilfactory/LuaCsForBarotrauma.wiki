@@ -62,6 +62,7 @@ end)
 * UnbanPlayer(string player, string endpoint)
 
 ## Game
+* bool RoundStarted
 * SendMessage(string msg, ChatMessageType messageType, Client sender = null, Character character = null)
 * SendTraitorMessage(Client client, string msg, string missionid, TraitorMessageType type)
 * SendDirectChatMessage(string sendername, string text, Character sender, ChatMessageType messageType = ChatMessageType.Private, Client client = null, string iconStyle = "")
