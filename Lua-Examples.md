@@ -76,6 +76,7 @@ if not shouldRun then
 end
 ```
 ```lua
+-- by jimmyl
 Hook.Add("chatMessage","controlhuskcommand",function(msg, client)
         if msg == "!controlhusk" then
             if client.Character ~= nil then
