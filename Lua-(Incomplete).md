@@ -138,6 +138,20 @@ Right = 2
 * void DisableWreckAI()
 * List<Submarine> GetConnectedSubs()
 * Vector2 FindSpawnPos(Vector2 spawnPos, Point? submarineSize = null, float subDockingPortOffset = 0.0f, int verticalMoveDir = 0) - Attempt to find a spawn position close to the specified position where the sub doesn't collide with walls/ruins
+### SubmarineBody
+* const float NeutralBallastPercentage = 0.07f;
+* const float HorizontalDrag = 0.01f;
+* const float VerticalDrag = 0.05f;
+* const float MaxDrag = 0.1f;
+* List<Vector2> HullVertices
+* struct Impact
+* Vector2 Velocity
+* public Vector2 Position
+* Submarine Submarine (The submarine this SubmarineBody is attached to)
+* void ApplyForce(Vector2 force)
+* void SetPosition(Vector2 position)
+* void FlipX() (Flips the submarine, finally!)
+* void Remove() (Probably dont do this!)
 ## WayPoint
 ## AfflictionPrefab
 
