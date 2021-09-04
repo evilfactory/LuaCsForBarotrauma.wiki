@@ -138,6 +138,7 @@ Right = 2
 * void DisableWreckAI()
 * List<Submarine> GetConnectedSubs()
 * Vector2 FindSpawnPos(Vector2 spawnPos, Point? submarineSize = null, float subDockingPortOffset = 0.0f, int verticalMoveDir = 0) - Attempt to find a spawn position close to the specified position where the sub doesn't collide with walls/ruins
+
 ### SubmarineBody
 * const float NeutralBallastPercentage = 0.07f;
 * const float HorizontalDrag = 0.01f;
@@ -152,6 +153,50 @@ Right = 2
 * void SetPosition(Vector2 position)
 * void FlipX() (Flips the submarine, finally!)
 * void Remove() (Probably dont do this!)
+
+### SubmarineInfo
+(Flags)
+* enum SubmarineTag
+{
+ Shuttle = 1,
+ HideInMenus = 2
+}
+* enum SubmarineType { Player, Outpost, OutpostModule, Wreck, BeaconStation, EnemySubmarine }
+* enum SubmarineClass { Undefined, Scout, Attack, Transport, DeepDiver }
+
+> Heres where the actual SubmarineInfo begins >
+Inherits: IDisposable
+* SubmarineTag Tags
+* readonly DateTime LastModifiedTime;
+* int RecommendedCrewSizeMin = 1
+* int RecommendedCrewSizeMax = 2
+* string Name
+* string DisplayName
+* string Description
+* int Price
+* bool InitialSuppliesSpawned (If the items placed in the sub editor such as flares in supply cabinets have already been given)
+* Version GameVersion
+* SubmarineType Type
+* SubmarineClass SubmarineClass;
+* OutpostModuleInfo OutpostModuleInfo
+* OutpostGenerationParams OutpostGenerationParams;
+* bool RequiredContentPackagesInstalled
+* readonly bool IsOutpost
+* readonly bool IsWreck
+* readonly bool IsBeacon
+* readonly bool IsPlayer
+* readonly bool IsCampaignCompatible
+* readonly bool IsCampaignCompatibleIgnoreClass (same as above but allows subs with Undefined class)
+* bool HasTag(SubmarineTag tag)
+* void AddTag(SubmarineTag tag)
+* void RemoveTag(SubmarineTag tag)
+* bool IsVanillaSubmarine()
+* void Dispose()
+* void Reload()
+* Vector2 Dimensions
+* int CargoCapacity
+* string FilePath
+* Md5Hash MD5Hash
 ## WayPoint
 ## AfflictionPrefab
 
