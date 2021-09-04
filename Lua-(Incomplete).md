@@ -155,16 +155,15 @@ Right = 2
 * void Remove() (Probably dont do this!)
 
 ### SubmarineInfo
-(Flags)
 * enum SubmarineTag
 {
  Shuttle = 1,
  HideInMenus = 2
-}
+} (Flags)
 * enum SubmarineType { Player, Outpost, OutpostModule, Wreck, BeaconStation, EnemySubmarine }
 * enum SubmarineClass { Undefined, Scout, Attack, Transport, DeepDiver }
 
-> Heres where the actual SubmarineInfo begins >
+> Heres where the actual SubmarineInfo begins
 Inherits: IDisposable
 * SubmarineTag Tags
 * readonly DateTime LastModifiedTime;
