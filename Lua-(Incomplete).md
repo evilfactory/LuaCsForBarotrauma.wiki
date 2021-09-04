@@ -104,6 +104,40 @@ end)
 ## Item
 ## Level
 ## Submarine
+Inherits: Entity, IServerSerializable
+* Submarine.Direction (Enum):
+None = 0
+Left = 1
+Right = 2
+* SubmarineInfo Info
+* CharacterTeamType TeamID = CharacterTeamType.None
+* static bool LockY (applies to all subs,default false)
+* static bool LockX (applies to all subs,default false)
+* static readonly Vector2 GridSize = Vector2(16.0f, 16.0f)
+* static readonly Submarine[2] MainSubs (First sub is always the player sub, Second can be nil or an enemy sub(?))
+* static Submarine MainSub (Player Sub)
+* readonly Dictionary<Submarine, DockingPort> ConnectedDockingPorts 
+* IEnumerable<Submarine> DockedTo (Submarines this sub is docked to)
+* bool ShowSonarMarker = true
+* GodMode = false
+* SubmarineBody SubBody
+* PhysicsBody PhysicsBody
+* Vector2 Position
+* Vector2 WorldPosition
+* float RealWorldCrushDepth (How deep down the sub gets crushed from the surface of Europa in meters (affected by level type, does not correspond to "actual" coordinate systems)
+* float RealWorldDepth (How deep down the sub is from the surface of Europa in meters (affected by level type, does not correspond to "actual" coordinate systems))
+* Vector2 Velocity (SUB GO BRRRRRRRRRRRRRRRRRRRRRR)
+* List<Vector2> HullVertices
+* bool AtDamageDepth (If the sub is getting crushed)
+* string ToString()
+* bool ImmuneToBallastFlora = false
+* void AttemptBallastFloraInfection(string identifier, float deltaTime, float probability) (Infect a ballast with ballast flora)
+* void MakeWreck() (Seems to replace all door restriction and IDs, and turns off the sonar marker. Also turns it into a static body.
+* WreckAI WreckAI (variable for the WreckAI)
+* bool CreateWreckAI()
+* void DisableWreckAI()
+* List<Submarine> GetConnectedSubs()
+* Vector2 FindSpawnPos(Vector2 spawnPos, Point? submarineSize = null, float subDockingPortOffset = 0.0f, int verticalMoveDir = 0) - Attempt to find a spawn position close to the specified position where the sub doesn't collide with walls/ruins
 ## WayPoint
 ## AfflictionPrefab
 
