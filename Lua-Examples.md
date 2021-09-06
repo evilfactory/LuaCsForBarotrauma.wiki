@@ -71,7 +71,7 @@ for key, value in pairs(enabledPackages) do
     end
 end
 
-if not shouldRun then
+if Game.IsDedicated or not shouldRun then
     -- make your code stop 
 end
 ```
