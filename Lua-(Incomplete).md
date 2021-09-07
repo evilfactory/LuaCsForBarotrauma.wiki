@@ -49,7 +49,8 @@ end)
 * **itemUnequip** - Same as itemUnequip, but for unequipping.
 * **changeFallDamage**
 * **gapOxygenUpdate** - Gets called every update when a gap passes oxygen, returns the Gap,First Hull and the Second Hull.
-* **signalReceived** - Gets called everytime an Item receives a wire signal, providing: Signal,Connection
+* **signalReceived** - Gets called everytime an Item receives a wire signal, providing: Signal, Connection
+* **signalReceived.YourComponentIdentifier** - Same as signalReceived, but gets called only when needed by specifying your component, better performance.
 * **wifiSignalTransmitted** - Gets called everytime a WifiComponent starts transmitting a signal; Provides the WifiComponent,the transmitting Signal, and sentFromChat. You can return true to cancel the signal from being transmitted.
 * **serverLog** - Gets called everytime something is logged to the Server Log, returns the text, and the ServerLogMessageType
 
