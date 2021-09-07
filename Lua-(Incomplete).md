@@ -61,6 +61,7 @@ end)
 * Kick(Client client, string reason = "")
 * Ban(Client client, string reason = "", bool range = false, float seconds = -1)
 * UnbanPlayer(string player, string endpoint)
+* bool CheckPermission(Client client, ClientPermissions permissions)
 
 ## Game
 * bool RoundStarted
