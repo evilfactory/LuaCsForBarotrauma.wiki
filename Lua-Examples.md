@@ -66,7 +66,7 @@ local enabledPackages = Game.GetEnabledContentPackages()
 local shouldRun = false
 
 for key, value in pairs(enabledPackages) do
-    if value.Name == "TelecommunicationsMod" then
+    if value.Name == "MyContentPackage" then
         shouldRun = true
     end
 end
@@ -74,7 +74,6 @@ end
 if Game.IsDedicated then shouldRun = true end
 
 if not shouldRun then
-    print("Telecommunications Mod Disabled.")
     return
 end
 ```
