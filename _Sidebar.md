@@ -1,1 +1,0 @@
-### * [Installing Lua For Barotrauma](https://github.com/evilfactory/Barotrauma-lua-attempt/wiki/Installing-Lua-For-Barotrauma)
