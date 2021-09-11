@@ -55,13 +55,23 @@ end)
 * **serverLog** - Gets called everytime something is logged to the Server Log, returns the text, and the ServerLogMessageType
 
 ## Player
-* Character[] GetAllCharacters()
-* Client[] GetAllClients()
-* SetClientCharacter(Client client, Character character)
-* Kick(Client client, string reason = "")
-* Ban(Client client, string reason = "", bool range = false, float seconds = -1)
-* UnbanPlayer(string player, string endpoint)
+**_This class is deprecated._**
+
+* Character[] GetAllCharacters() 
+**(use Character.CharacterList instead)**
+ 
+* Client[] GetAllClients()       
+**(use Client.ClientList instead)**
+* SetClientCharacter(Client client, Character character) 
+**(use client.SetClientCharacter(Character character) instead)**
+* Kick(Client client, string reason = "")                
+**(use client.Kick(string reason) instead)**
+* Ban(Client client, string reason = "", bool range = false, float seconds = -1) 
+**(use client.Ban(bool range = false, float seconds = -1) instead)**
+* UnbanPlayer(string player, string endpoint) 
+**(use Client.Unban(string player, string endpoint instead)**
 * bool CheckPermission(Client client, ClientPermissions permissions)
+**(use client.CheckPermission(ClientPermissions permissions)**
 
 ## Game
 * bool RoundStarted
