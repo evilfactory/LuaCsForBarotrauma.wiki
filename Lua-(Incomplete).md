@@ -1,3 +1,5 @@
+# This wiki is outdated, see the [new wiki](https://evilfactory.github.io/Barotrauma-lua-attempt/)
+
 If you want to learn how Lua works and the syntax, you can check these websites: https://www.lua.org/manual/5.2/ https://www.tutorialspoint.com/lua/lua_overview.htm
 
 (not everything is documented here, i'm still adding stuff)
