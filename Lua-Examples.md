@@ -1,3 +1,5 @@
+# This wiki is outdated, see the [new wiki](https://evilfactory.github.io/Barotrauma-lua-attempt/manual/lua-examples/)
+
 # Examples
 
 ```lua
