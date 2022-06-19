@@ -1,4 +1,4 @@
-# This wiki is outdated, see the [new wiki](https://evilfactory.github.io/Barotrauma-lua-attempt/manual/installing-lua-for-barotrauma-manually/)
+# This wiki is outdated, see the [new wiki](https://evilfactory.github.io/LuaCsForBarotrauma/lua-docs/index.html)
 
 ## Instructions
 1. Download [latest version of Barotrauma Lua](https://github.com/evilfactory/Barotrauma-lua-attempt/releases/download/latest/barotrauma_lua_windows.zip)
